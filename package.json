@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-uuidv7-ulid-kit",
+  "version": "1.0.0",
+  "description": "RFC 9562 Time-Sortable UUIDv7 & ULID Generator",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-uuidv7-ulid-kit": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-uuidv7-ulid-kit"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
